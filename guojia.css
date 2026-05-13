@@ -1,0 +1,107 @@
+#guojia{
+	margin-top: 1px;
+	height: 100vh;
+	width:100%;
+	background-color: rgb(10, 10, 10,0.35);
+	position: relative;
+}
+#wusasi,#weiduoliya,#xulagu{	
+	position: absolute;
+	background-color: darkcyan;
+	width: 50vw;
+	height: 25vh;
+	box-shadow: 0 0 15px 2px;
+	border-radius: 5%;
+}
+#wusasi{
+	top:8vh;
+	left:3vw;
+}
+#weiduoliya{
+	top:37.5vh;
+	left:3vw;
+}
+#xulagu{
+	top:67vh;
+	left:3vw;
+}
+
+
+#wusasitu,#weiduoliyatu,#xulagutu{
+	position: absolute;
+	top:0;
+	left:3.5vh;
+	height: 18vh;
+	width: 12vw;
+}
+
+#text01,#text02,#text03{
+	position:absolute;
+	top:0;
+	left: 16vw;
+	padding-top: 15px;
+	padding-right:30px;
+}
+/*图*/
+#wu1,#wu2,#wei1,#wei2,#xu1,#xu2{
+	height: 25vh;
+	position: absolute;
+	transition:all 1s ease;
+	box-shadow: 0 0 5px 0.5px;
+	border-radius:5px;
+
+}
+
+#wu1{
+	right: 1vw;
+	top:8vh;
+}
+#wu2{
+	left:55vw;
+	top:8vh;
+}
+#wei1{
+	left:55vw;
+	top:37vh;
+}
+#wei2{
+	right:1vw;
+	top:37vh;
+}
+
+#xu1{
+	left:55vw;
+	top:67vh;
+	
+}
+#xu2{
+	right: 1vw;
+	top:67vh;
+}
+
+#wu1:hover,#wu2:hover{
+	top:5vh;
+	height: 38vh;
+	width: auto;
+	z-index: 100;
+}
+#wei1:hover,#wei2:hover{
+	top:30vh;
+	height: 38vh;
+	width: auto;
+	z-index: 100;
+}
+#xu1:hover,#xu2:hover{
+	top:60vh;
+	height: 38vh;
+	width: auto;
+	z-index: 100;
+}
+.zi{
+	position: absolute;
+	bottom: 5px;
+	width: 15vw;
+	text-align: center;
+	font-size: 23px;
+	text-shadow: 0px 0px 1px darkgoldenrod;
+}

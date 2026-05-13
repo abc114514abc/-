@@ -1,0 +1,177 @@
+
+#ganyuan{
+	margin-top: 1px;
+	height:100vh;
+	width: 100%;
+	background-color: rgb(10, 10, 10,0.35);
+	position: relative;
+}
+/*左下4小框*/
+#amiya,#M3,#hongdi,#jiushen{
+	position: absolute;
+	bottom: 100px;
+	border: 4px solid darkgrey;
+	background-color:seashell;
+	box-shadow: 1px 1px 12px 2px;
+	transition: all 0.2s ease;
+	border-radius: 4%;
+}
+#amiya:hover,#M3:hover,#hongdi:hover,#jiushen:hover{
+	height: 200px;
+}
+#amiya:active,#M3:active,#hongdi:active,#jiushen:active{
+	background-color: gray; 
+	transform: scale(0.97);
+}
+#amiya{
+	left:90px;
+}
+#M3{
+	left:250px;
+}
+#hongdi{
+	left:410px;
+}
+#jiushen{
+	left:570px;
+}
+
+
+.datou{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	width: 110px;
+	height: auto;
+	border-bottom: 1px solid white;
+}
+
+
+
+#img1,#text1{
+    opacity: 1;
+}
+
+.tupian{
+	position: absolute;
+	right:150px;
+	top: 5vh;
+	opacity: 0;
+	height:90vh;
+	width: auto;
+}
+#img2,#img3{
+	height:100vh;
+	top:0;
+	
+}
+/*文字效果*/
+#amiyazi,#M3zi,#hongdizi,#jiushenzi{
+	font-size: 20px;
+	color: black;
+	text-shadow: 0.5px 0.5px 0px darkslategrey;
+	float: center;
+	text-align: center;
+}
+.text-content{
+	position: absolute;
+	left: 70px;
+	top:100px;
+	color: black;
+	background-color:gray;
+	width: 35vw;
+	height: 42vh;
+	box-shadow: 0 0 40px 2px;
+	border-radius: 10% 10% 10% 10% ;
+	padding-left: 15px;
+	padding-right: 15px;
+
+}
+.text-content p:first-child{
+	text-align: center;
+	font-size: 16px;
+}
+.text-content p:nth-child(2){
+	text-align: center;
+	font-size: 30px;
+}
+.text-content p:nth-child(7){
+	font-size: 15px;
+	text-indent: 2em;
+	text-align: left;
+}
+.text-content p:last-child{
+	text-align: right;
+}
+
+
+input[type="radio"] {
+    display: none;
+}
+/*右图1*/
+#radio1:checked~#img1{
+	opacity: 1;
+	transition:opacity 1s ease,transform 6s ease;
+	transform: translate(70px,0);
+}
+#radio1:checked~#text1{
+	opacity: 1;
+	transition:opacity 2s ease,transform 4s ease;
+	transform: translate(20px,0);
+}
+#radio1:checked~#img2,#radio1:checked~#img3,#radio1:checked~#img4,
+#radio1:checked~#text2,#radio1:checked~#text3,#radio1:checked~#text4{
+	opacity: 0;
+}
+
+/*图2*/
+#radio2:checked~#img2{
+	opacity: 1;
+	transition:opacity 1s ease,transform 6s ease;
+	transform: translate(70px,0);
+}
+#radio2:checked~#text2{
+	opacity: 1;
+	transition:opacity 2s ease,transform 4s ease;
+	transform: translate(20px,0);
+	
+}
+#radio2:checked~#img1,#radio2:checked~#img3,#radio2:checked~#img4,
+#radio2:checked~#text1,#radio2:checked~#text3,#radio2:checked~#text4{
+	opacity:0;
+}
+
+/*图3*/
+#radio3:checked~#img3{
+	opacity: 1;
+	transition:opacity 1s ease,transform 6s ease;
+	transform: translate(70px,0);
+}
+#radio3:checked~#text3{
+	opacity: 1;
+	transition:opacity 2s ease,transform 4s ease;
+	transform: translate(20px,0);
+	
+}
+#radio3:checked~#img1,#radio3:checked~#img2,#radio3:checked~#img4,
+#radio3:checked~#text1,#radio3:checked~#text2,#radio3:checked~#text4{
+	opacity: 0;
+}
+
+/*图4*/
+#radio4:checked~#img4{
+	opacity: 1;
+	transition:opacity 1s ease,transform 6s ease;
+	transform: translate(70px,0);
+}
+#radio4:checked~#text4{
+	opacity: 1;
+	transition:opacity 2s ease,transform 4s ease;
+	transform: translate(20px,0);
+	
+}
+#radio4:checked~#img1,#radio4:checked~#img2,#radio4:checked~#img3,
+#radio4:checked~#text1,#radio4:checked~#text2,#radio4:checked~#text3{
+	opacity: 0;
+}
+
